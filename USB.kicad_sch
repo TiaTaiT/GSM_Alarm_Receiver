@@ -2021,7 +2021,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "62k"
 			(at 109.22 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2076,7 +2076,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805JR-0747KL"
+		(property "MPN" "RC0805JR-0762KL"
 			(at 106.68 57.15 0)
 			(hide yes)
 			(show_name no)

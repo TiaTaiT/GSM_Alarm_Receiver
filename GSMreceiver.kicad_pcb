@@ -4968,18 +4968,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "4080e6c2-6c50-4a69-b25c-9fb0e2bb99b8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 0 0 0)
 			(unlocked yes)
@@ -5634,18 +5622,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "51d2a5ad-52a1-4d0f-a55b-e17cf4c88f62")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/323c1cab-6834-44a8-8654-c93c581ecae7/94a2cde2-2295-4d36-8348-ded08a72e023")
 		(sheetname "/RFmodule/")
@@ -5894,18 +5870,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "345c97e2-4d54-42d1-9d10-8c9ffdf6c211")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -7064,18 +7028,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "06977705-d4b0-4fe7-97d0-a75c5931bc18")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -7650,18 +7602,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "04b10833-9d79-481c-ac1e-7b206da9d8b6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Manufacturer" "onsemi"
 			(at 0 0 0)
 			(unlocked yes)
@@ -8039,18 +7979,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "98ff44b8-dadc-46bb-8db5-347573b1867f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -10814,19 +10742,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "e9d5e5df-7b8f-4e71-b469-1cbf554ab75c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "Murata Electronics"
 			(at 0 0 270)
 			(unlocked yes)
@@ -11019,19 +10934,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "9cfa27a2-05b1-4004-8c73-97ed364ac11a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -12254,19 +12156,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "7a3dec7b-c520-4311-9782-ed86f017ae13")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -13368,19 +13257,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "20459b4d-02eb-49dd-99f5-c555a649eda0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -18737,19 +18613,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "404ae593-7023-47ce-a578-39d2ee2fd18c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -20578,19 +20441,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "0ea19fe7-e286-4af0-a0b2-a9dc3da87ef2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -20766,19 +20616,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "0f928930-114c-49ec-b0fa-bf7c5ba872e5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -21140,19 +20977,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "9fcbd6ab-2fc7-422d-8751-19a83630214c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -22061,19 +21885,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "9022f909-88b4-4b1b-a64f-7c0368f8cb3e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -22249,19 +22060,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "9a752b25-7f89-4aa4-ac4e-67982e51ba0e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -23339,19 +23137,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "8d3deb37-b6e4-4169-921c-e87dd6641517")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -24075,19 +23860,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "dd8e5f63-9030-41d3-b42a-a7c3d550b1c9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "Murata Electronics"
 			(at 0 0 180)
 			(unlocked yes)
@@ -24446,19 +24218,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "7b81cee3-85ca-4740-b272-c99794590e68")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -25383,19 +25142,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "3b19ffbd-b387-4ef7-b430-b6abd498096a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -26619,19 +26365,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "c96e0490-181d-41d3-9d7d-d5faa343bb3c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -26807,19 +26540,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "14136683-16d0-498a-abc3-4a2b1541100c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -29259,19 +28979,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "8b4c9b1f-32f9-46aa-8e2b-b180df8ca948")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 90)
 			(unlocked yes)
@@ -30175,19 +29882,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "a2fb7593-f399-48ad-ab2a-add6d020cecc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -30363,19 +30057,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "baf21d24-82c7-42ad-a3d7-f7ef6473bae0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -30740,19 +30421,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "6fde2576-58cc-44c2-aeb8-35f3c95876b2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -30928,19 +30596,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "092be716-8472-4d6d-bc4f-71915f98e52e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -35352,19 +35007,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "b7f85944-bfd1-4289-aa05-42699c453aa6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -35544,19 +35186,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "72037b14-f94b-4fc1-93c8-f1efe397ec43")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
@@ -35732,19 +35361,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "8a47212d-adbd-42a4-8dda-6027a5004f95")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -37261,19 +36877,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "056d5c8f-b38e-4bd5-9519-6eae97bbb5b0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 180)
 			(unlocked yes)
@@ -37598,7 +37201,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "47k"
+		(property "Value" "62k"
 			(at 0 -1.65 90)
 			(layer "B.Fab")
 			(uuid "2a0c3fe9-1c63-46b5-b0cc-c8e1ac804bf4")
@@ -37648,7 +37251,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805JR-0747KL"
+		(property "MPN" "RC0805JR-0762KL"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37809,19 +37412,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "8b2e4223-8df8-4feb-9add-87fa80b57b5d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -38001,19 +37591,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "a49c5384-4437-4df5-93c1-94ce16f8c57a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -39065,19 +38642,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "19395a1c-bbb9-465a-af78-4c47424f6fb3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "Manufacturer" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
@@ -39434,19 +38998,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "3f621165-62f9-4073-8351-2b9157959a26")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -45270,6 +44821,158 @@
 		(uuid "f173e553-612d-48f9-baa3-5d7e2016684d")
 	)
 	(segment
+		(start 46.9375 36.1)
+		(end 51.5 36.1)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/RFmodule/USB_VBUS")
+		(uuid "43b84bc5-a0bc-44b7-a28f-2cde4ab127eb")
+	)
+	(segment
+		(start 53.95 35.05)
+		(end 52.7 33.8)
+		(width 0.4)
+		(layer "B.Cu")
+		(net "/RFmodule/USB_VBUS")
+		(uuid "5f8ae1c3-85ec-4b53-ae54-11425ea39747")
+	)
+	(segment
+		(start 53.95 39.15)
+		(end 53.95 35.05)
+		(width 0.4)
+		(layer "B.Cu")
+		(net "/RFmodule/USB_VBUS")
+		(uuid "8d4482eb-5820-4359-8849-64533e152389")
+	)
+	(segment
+		(start 45.9375 37.1)
+		(end 46.9375 36.1)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/RFmodule/USB_VBUS")
+		(uuid "db67e7c8-faf1-411c-a4f2-0ae757925ca5")
+	)
+	(segment
+		(start 52.61 34.99)
+		(end 52.61 33.8)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/RFmodule/USB_VBUS")
+		(uuid "e2797171-4c59-4760-9760-241c5431d319")
+	)
+	(segment
+		(start 52.7 33.8)
+		(end 52.61 33.8)
+		(width 0.4)
+		(layer "B.Cu")
+		(net "/RFmodule/USB_VBUS")
+		(uuid "f62e82dd-4de8-47ee-933a-842275271fd3")
+	)
+	(segment
+		(start 51.5 36.1)
+		(end 52.61 34.99)
+		(width 0.6)
+		(layer "B.Cu")
+		(net "/RFmodule/USB_VBUS")
+		(uuid "f8599c8c-1d39-4d9b-9d50-84bf9e39e800")
+	)
+	(segment
+		(start 50 33.8)
+		(end 49.1 32.9)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_N")
+		(uuid "50c2d9bf-949e-4b8e-b927-cc7a4cb3001e")
+	)
+	(segment
+		(start 49.1 32.9)
+		(end 49.1 32)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_N")
+		(uuid "72491462-ff54-45b5-8d52-e9edbd547b36")
+	)
+	(segment
+		(start 51.169999 31.05)
+		(end 51.619999 31.5)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_N")
+		(uuid "99691b92-b795-429c-b6d5-f0b9b4d8ea26")
+	)
+	(segment
+		(start 50.05 31.05)
+		(end 51.169999 31.05)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_N")
+		(uuid "ae80faa6-1c5e-4135-826c-e20932dfa689")
+	)
+	(segment
+		(start 49.1 32)
+		(end 50.05 31.05)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_N")
+		(uuid "e011cd5a-5bb3-419b-8c09-25c312b5e390")
+	)
+	(segment
+		(start 51.619999 31.5)
+		(end 52.1 31.5)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_N")
+		(uuid "f594406f-43b7-471c-8239-473fc3f4b304")
+	)
+	(segment
+		(start 51.619999 30.1)
+		(end 52.1 30.1)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_P")
+		(uuid "054dc4df-b561-4a1b-868b-f387df75fbd0")
+	)
+	(segment
+		(start 48.6 32.96)
+		(end 48.6 31.8)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_P")
+		(uuid "0ba46d51-e2b8-47bc-9710-b3e80bddfbcc")
+	)
+	(segment
+		(start 51.169999 30.55)
+		(end 51.619999 30.1)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_P")
+		(uuid "12b44307-16e6-471b-95ed-b338073feb26")
+	)
+	(segment
+		(start 49.85 30.55)
+		(end 51.169999 30.55)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_P")
+		(uuid "75792f27-48ef-4573-bad5-43b18b16e52f")
+	)
+	(segment
+		(start 47.76 33.8)
+		(end 48.6 32.96)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_P")
+		(uuid "b0c5ae0b-2eae-4ab3-a44b-8c004ab329ca")
+	)
+	(segment
+		(start 48.6 31.8)
+		(end 49.85 30.55)
+		(width 0.25)
+		(layer "B.Cu")
+		(net "/RFmodule/RF_USB_P")
+		(uuid "f999adf5-a4c4-4dc8-a1d4-9d2d7da72cc6")
+	)
+	(segment
 		(start 92 40)
 		(end 92 42.4)
 		(width 0.6)
@@ -48275,62 +47978,6 @@
 		(uuid "feca6f2e-cb4f-4cd1-a5bb-1364bed744a1")
 	)
 	(segment
-		(start 46.9375 36.1)
-		(end 51.5 36.1)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "/RFmodule/USB_VBUS")
-		(uuid "43b84bc5-a0bc-44b7-a28f-2cde4ab127eb")
-	)
-	(segment
-		(start 53.95 35.05)
-		(end 52.7 33.8)
-		(width 0.4)
-		(layer "B.Cu")
-		(net "/RFmodule/USB_VBUS")
-		(uuid "5f8ae1c3-85ec-4b53-ae54-11425ea39747")
-	)
-	(segment
-		(start 53.95 39.15)
-		(end 53.95 35.05)
-		(width 0.4)
-		(layer "B.Cu")
-		(net "/RFmodule/USB_VBUS")
-		(uuid "8d4482eb-5820-4359-8849-64533e152389")
-	)
-	(segment
-		(start 45.9375 37.1)
-		(end 46.9375 36.1)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "/RFmodule/USB_VBUS")
-		(uuid "db67e7c8-faf1-411c-a4f2-0ae757925ca5")
-	)
-	(segment
-		(start 52.61 34.99)
-		(end 52.61 33.8)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "/RFmodule/USB_VBUS")
-		(uuid "e2797171-4c59-4760-9760-241c5431d319")
-	)
-	(segment
-		(start 52.7 33.8)
-		(end 52.61 33.8)
-		(width 0.4)
-		(layer "B.Cu")
-		(net "/RFmodule/USB_VBUS")
-		(uuid "f62e82dd-4de8-47ee-933a-842275271fd3")
-	)
-	(segment
-		(start 51.5 36.1)
-		(end 52.61 34.99)
-		(width 0.6)
-		(layer "B.Cu")
-		(net "/RFmodule/USB_VBUS")
-		(uuid "f8599c8c-1d39-4d9b-9d50-84bf9e39e800")
-	)
-	(segment
 		(start 53.6 31.5)
 		(end 53.12 31.5)
 		(width 0.25)
@@ -48965,102 +48612,6 @@
 		(layer "B.Cu")
 		(net "/BATTERY_LEVEL")
 		(uuid "f910b797-4ccb-470c-bd69-acbb05acef19")
-	)
-	(segment
-		(start 50 33.8)
-		(end 49.1 32.9)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_N")
-		(uuid "50c2d9bf-949e-4b8e-b927-cc7a4cb3001e")
-	)
-	(segment
-		(start 49.1 32.9)
-		(end 49.1 32)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_N")
-		(uuid "72491462-ff54-45b5-8d52-e9edbd547b36")
-	)
-	(segment
-		(start 51.169999 31.05)
-		(end 51.619999 31.5)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_N")
-		(uuid "99691b92-b795-429c-b6d5-f0b9b4d8ea26")
-	)
-	(segment
-		(start 50.05 31.05)
-		(end 51.169999 31.05)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_N")
-		(uuid "ae80faa6-1c5e-4135-826c-e20932dfa689")
-	)
-	(segment
-		(start 49.1 32)
-		(end 50.05 31.05)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_N")
-		(uuid "e011cd5a-5bb3-419b-8c09-25c312b5e390")
-	)
-	(segment
-		(start 51.619999 31.5)
-		(end 52.1 31.5)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_N")
-		(uuid "f594406f-43b7-471c-8239-473fc3f4b304")
-	)
-	(segment
-		(start 51.619999 30.1)
-		(end 52.1 30.1)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_P")
-		(uuid "054dc4df-b561-4a1b-868b-f387df75fbd0")
-	)
-	(segment
-		(start 48.6 32.96)
-		(end 48.6 31.8)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_P")
-		(uuid "0ba46d51-e2b8-47bc-9710-b3e80bddfbcc")
-	)
-	(segment
-		(start 51.169999 30.55)
-		(end 51.619999 30.1)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_P")
-		(uuid "12b44307-16e6-471b-95ed-b338073feb26")
-	)
-	(segment
-		(start 49.85 30.55)
-		(end 51.169999 30.55)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_P")
-		(uuid "75792f27-48ef-4573-bad5-43b18b16e52f")
-	)
-	(segment
-		(start 47.76 33.8)
-		(end 48.6 32.96)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_P")
-		(uuid "b0c5ae0b-2eae-4ab3-a44b-8c004ab329ca")
-	)
-	(segment
-		(start 48.6 31.8)
-		(end 49.85 30.55)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "/RFmodule/RF_USB_P")
-		(uuid "f999adf5-a4c4-4dc8-a1d4-9d2d7da72cc6")
 	)
 	(segment
 		(start 77.7 55.9)
